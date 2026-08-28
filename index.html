@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORIVIA — Luxury Clothing</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080808;color:#f5f0e6}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;border-bottom:1px solid #2d2515;position:sticky;top:0;background:#080808ee;backdrop-filter:blur(8px);z-index:10}
+.logo{font-size:27px;letter-spacing:7px;color:#d4af37;font-weight:700}
+nav a{color:#f5f0e6;text-decoration:none;margin-left:24px;font-size:14px}
+.hero{min-height:78vh;display:flex;align-items:center;padding:70px 7%;background:radial-gradient(circle at 80% 30%,#3a2b0b 0,#151108 25%,#080808 60%)}
+.hero h1{font-size:clamp(48px,9vw,100px);letter-spacing:8px;line-height:.95}
+.gold{color:#d4af37}
+.hero p{max-width:520px;color:#c8c0ad;margin:28px 0;font-size:18px;line-height:1.6}
+.btn{display:inline-block;background:#d4af37;color:#080808;text-decoration:none;padding:14px 25px;border-radius:2px;font-weight:700}
+section{padding:75px 7%}
+.title{text-align:center;margin-bottom:38px;font-size:34px;letter-spacing:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.card{background:#111;border:1px solid #302714;padding:16px}
+.photo{height:280px;background:linear-gradient(135deg,#292929,#0b0b0b);display:flex;align-items:center;justify-content:center;color:#8d7a45;letter-spacing:2px}
+.card h3{margin:16px 0 7px}
+.price{color:#d4af37;margin-bottom:14px}
+.about{max-width:800px;margin:auto;text-align:center;color:#c8c0ad;line-height:1.8}
+.contact{text-align:center;background:#0e0d09}
+footer{text-align:center;padding:28px;color:#827b6d;border-top:1px solid #2d2515;font-size:13px}
+@media(max-width:650px){nav{display:none}.hero{min-height:70vh}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ORIVIA</div>
+<nav><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero">
+<div>
+<p class="gold">EST. 2026 • LUXURY CLOTHING</p>
+<h1>WEAR<br><span class="gold">YOUR</span><br>STORY.</h1>
+<p>Timeless silhouettes, refined details and a modern luxury attitude — welcome to ORIVIA.</p>
+<a class="btn" href="#collection">EXPLORE COLLECTION</a>
+</div>
+</section>
+
+<section id="collection">
+<h2 class="title">NEW COLLECTION</h2>
+<div class="grid">
+<div class="card"><div class="photo">PRODUCT PHOTO</div><h3>Signature Set</h3><div class="price">₹2,499</div><a class="btn" href="#contact">ENQUIRE</a></div>
+<div class="card"><div class="photo">PRODUCT PHOTO</div><h3>Midnight Dress</h3><div class="price">₹2,999</div><a class="btn" href="#contact">ENQUIRE</a></div>
+<div class="card"><div class="photo">PRODUCT PHOTO</div><h3>Royal Kurta Set</h3><div class="price">₹2,199</div><a class="btn" href="#contact">ENQUIRE</a></div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">THE ORIVIA STORY</h2>
+<p class="about">ORIVIA is a contemporary clothing label built around confidence, elegance and individuality. Every piece is designed to feel premium while remaining effortless to wear.</p>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="title">LET'S CONNECT</h2>
+<p style="color:#c8c0ad;margin-bottom:25px">For orders, collaborations and product enquiries.</p>
+<a class="btn" href="https://wa.me/" target="_blank">WHATSAPP US</a>
+</section>
+</main>
+
+<footer>© 2026 ORIVIA. All rights reserved.</footer>
+</body>
+</html>
